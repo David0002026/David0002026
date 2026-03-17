@@ -33,6 +33,7 @@ aprender nuevas tecnologías y mejorar mis habilidades en desarrollo.
   <li>Resolución de problemas</li>
   <li>Desarrollo web básico</li>
   <li>Trabajo con bases de datos</li>
+  <li>Manejo de desarrolo movil</li>
   <li>Control de versiones con Git</li>
 </ul>
 
