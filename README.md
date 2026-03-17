@@ -38,18 +38,14 @@ aprender nuevas tecnologías y mejorar mis habilidades en desarrollo.
 
 ---
 
-<h2 style="color:#00f7ff;">📊 Estadísticas</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight" />
-</p>
 
 ---
 
 <h2 style="color:#00f7ff;">🌐 Conecta conmigo</h2>
 
 <p align="center">
-  <a href="https://github.com/TU-USUARIO">
+  <a href="https://github.com/David0002026">
     <img src="https://img.shields.io/badge/GitHub-00f7ff?style=for-the-badge&logo=github&logoColor=black"/>
   </a>
 </p>
